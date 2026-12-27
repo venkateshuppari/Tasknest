@@ -55,7 +55,7 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 
 ## Screenshots
 ![Task board](board.png)
-
+![Passing tests](tests.png)
 ## AI development experience
 An AI assistant generated the initial code and the title-editing feature.
 
