@@ -54,7 +54,5 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 - No automated frontend tests
 
 ## Screenshots
-![Task board](screenshots/board.png)
-
-![Passing tests](screenshots/tests.png)
+![Task board](board.png)
 
