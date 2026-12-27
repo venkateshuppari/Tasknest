@@ -56,3 +56,10 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 ## Screenshots
 ![Task board](board.png)
 
+## AI development experience
+An AI assistant generated the initial code and the title-editing feature.
+
+### Code0
+| Task | What Code0 did | What I verified | Outcome |
+|---|---|---|---|
+
