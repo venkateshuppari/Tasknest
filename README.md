@@ -59,7 +59,12 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 ## AI development experience
 An AI assistant generated the initial code and the title-editing feature.
 
+## AI development experience
+An AI assistant (Claude) generated the initial code and the title-editing feature. I then used Code0 for the tasks below.
+
 ### Code0
 | Task | What Code0 did | What I verified | Outcome |
 |---|---|---|---|
-
+| Understanding team isolation | Traced how `req.user.team` restricts reads and writes | Compared it with the queries in `tasks.js` | Explanation was correct; no code change |
+| Security review of `auth.js` | Flagged short invite codes, then lengthened them from 4 to 8 bytes | Checked the changed line and ran `npm test` | Change kept; rate limiting is still a limitation |
+| Testing | Added a test for assigning a task to a user from another team | Ran `npm test` | Test passes; invalid assignee returns 400 |
