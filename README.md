@@ -2,6 +2,8 @@
 
 A team task manager for small student or project teams that lose track of who is doing what in group chats.
 
+**Author:** [Uppari Venkatesh](https://github.com/venkateshuppari)
+
 ## Features
 - Register and log in (bcrypt password hashing, JWT sessions)
 - Create a team, or join one with an invite code
@@ -27,19 +29,25 @@ React client → REST API (Express) → Mongoose → MongoDB
 | GET, POST | /api/tasks | List (optional `?status=`), create |
 | PATCH, DELETE | /api/tasks/:id | Update, delete |
 
-## Setup
+## Setup and run on localhost
 Needs Node.js 20.6+ and MongoDB running locally (or a MongoDB Atlas URL).
 
-    cd server
+    git clone https://github.com/venkateshuppari/Tasknest.git
+    cd Tasknest/server
     npm install
     cp .env.example .env    # then set MONGO_URL and JWT_SECRET
     npm start
 
-In a second terminal:
+In a second terminal, from the `Tasknest` folder:
 
     cd client
     npm install
-    npm run dev             # http://localhost:5173
+    npm run dev
+
+### Check that it is running
+1. The server terminal shows `API on http://localhost:5000`.
+2. Open http://localhost:5173 and create an account and team.
+3. Add a task, edit it, move it, then refresh. The change should remain.
 
 ## Testing
     cd server
@@ -55,9 +63,8 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 
 ## Screenshots
 ![Task board](board.png)
+
 ![Passing tests](tests.png)
-## AI development experience
-An AI assistant generated the initial code and the title-editing feature.
 
 ## AI development experience
 An AI assistant (Claude) generated the initial code and the title-editing feature. I then used Code0 for the tasks below.
