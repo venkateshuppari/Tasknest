@@ -58,5 +58,3 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 
 ![Passing tests](screenshots/tests.png)
 
-## AI development experience
-An AI
