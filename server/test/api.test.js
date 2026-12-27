@@ -40,6 +40,8 @@ test('auth, task workflow, validation and team isolation', async () => {
   assert.equal((await call('PATCH', `/tasks/${id}`, { status: 'later' }, token)).status, 400);
 
   const b = await call('POST', '/auth/register', user('b@x.com', { teamName: 'Beta' }));
+  const otherTeam = await call('GET', '/team', null, b.data.token);
+  assert.equal((await call('PATCH', `/tasks/${id}`, { assignee: otherTeam.data.members[0]._id }, token)).status, 400);
   assert.equal((await call('DELETE', `/tasks/${id}`, null, b.data.token)).status, 404);
   const { code } = (await call('GET', '/team', null, token)).data;
   await call('POST', '/auth/register', user('c@x.com', { code }));
