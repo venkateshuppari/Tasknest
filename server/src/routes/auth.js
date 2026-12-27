@@ -19,7 +19,7 @@ router.post('/register', async (req, res) => {
 
   const team = code
     ? await Team.findOne({ code: code.toUpperCase() })
-    : new Team({ name: teamName, code: randomBytes(4).toString('hex').toUpperCase() });
+    : new Team({ name: teamName, code: randomBytes(8).toString('hex').toUpperCase() });
   if (!team) throw fail(404, 'Invite code not found');
   const user = new User({ name, email, team: team._id, passwordHash: await bcrypt.hash(password, 10) });
   await user.validate(); // check the user first, so bad input leaves no empty team
