@@ -54,7 +54,12 @@ Uses a local `tasknest_test` database (or `TEST_MONGO_URL`), which is **erased**
 - No automated frontend tests
 
 ## Screenshots
-![Task board](screenshots/board.png)
+![Task board](board.png)
 
-![Passing tests](screenshots/tests.png)
+## AI development experience
+An AI assistant generated the initial code and the title-editing feature.
+
+### Code0
+| Task | What Code0 did | What I verified | Outcome |
+|---|---|---|---|
 
